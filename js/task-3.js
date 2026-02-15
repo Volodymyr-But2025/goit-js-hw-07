@@ -1,9 +1,8 @@
-function getElementWidth(content, padding, border) {
-  let allWidth =
-    parseFloat(content) + parseFloat(padding) * 2 + parseFloat(border) * 2;
-
-  return allWidth;
-}
-console.log(getElementWidth('50px', '8px', '4px')); // 74
-console.log(getElementWidth('60px', '12px', '8.5px')); // 101
-console.log(getElementWidth('200px', '0px', '0px')); // 200
+const userNameInput = document.querySelector('#name-input');
+const userNameOutput = document.querySelector('#name-output');
+userNameInput.addEventListener(
+  'input',
+  () =>
+    (userNameOutput.textContent =
+      userNameInput.value.trim() === '' ? 'Anonymous' : userNameInput.value)
+);
