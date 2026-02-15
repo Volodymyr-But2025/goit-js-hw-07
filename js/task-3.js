@@ -4,5 +4,7 @@ userNameInput.addEventListener(
   'input',
   () =>
     (userNameOutput.textContent =
-      userNameInput.value.trim() === '' ? 'Anonymous' : userNameInput.value)
+      userNameInput.value.trim() === ''
+        ? 'Anonymous'
+        : userNameInput.value.trim())
 );
